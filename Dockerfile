@@ -1,6 +1,8 @@
 # syntax=docker/dockerfile:1
 
-FROM ghcr.io/astral-sh/uv:0.11-python3.14-bookworm-slim AS builder
+FROM python:3.14-slim AS builder
+
+COPY --from=ghcr.io/astral-sh/uv:0.11 /uv /uvx /bin/
 
 ENV UV_COMPILE_BYTECODE=1 \
     UV_LINK_MODE=copy \
@@ -18,7 +20,7 @@ COPY src ./src
 RUN uv sync --locked --no-dev --no-editable
 
 
-FROM python:3.14-slim-bookworm AS runtime
+FROM python:3.14-slim AS runtime
 
 # Create a dedicated non-root user and group
 RUN groupadd --system --gid 10001 cronomuse \
