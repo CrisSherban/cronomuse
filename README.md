@@ -1,6 +1,12 @@
 # CronoMuse
 
 [![CI](https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml/badge.svg)](https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/CrisSherban/cronomuse?sort=semver)](https://github.com/CrisSherban/cronomuse/releases)
+[![Python 3.14+](https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-7C3AED)](https://modelcontextprotocol.io/)
+[![Docker Multi-Arch](https://img.shields.io/badge/docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white)](Dockerfile)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16A34A.svg)](LICENSE)
 
 **CronoMuse** is a lightweight, self-hostable Remote MCP Server (Stateless Streamable HTTP) that connects your Cronometer nutrition diary to **Meta Muse** as a Custom Connector. It requires **no browser automation** and **no Cronometer Gold subscription**.
 
