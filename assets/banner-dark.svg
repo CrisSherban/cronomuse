@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 176" width="740" height="176" role="img" aria-labelledby="cm-title-d cm-desc-d">
+  <title id="cm-title-d">CronoMuse</title>
+  <desc id="cm-desc-d">CronoMuse logo featuring a playful winking blue-violet AI Muse robot mascot with a leaf-sprout antenna peeking out of a warm coral nutrition bowl beside the CronoMuse wordmark.</desc>
+
+  <defs>
+    <!-- Bowl warm coral-orange gradient -->
+    <linearGradient id="bowl-grad-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7849"/>
+      <stop offset="55%" stop-color="#FF5722"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+
+    <!-- Bowl rim gradient -->
+    <linearGradient id="rim-grad-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="55%" stop-color="#FF6733"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+
+    <!-- Fresh leaf emerald gradient -->
+    <linearGradient id="leaf-grad-d" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+
+    <!-- Muse-bot head bright blue-to-violet gradient for dark backgrounds -->
+    <linearGradient id="bot-head-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="45%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <!-- Visor dark glass gradient -->
+    <linearGradient id="visor-grad-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <!-- Chopsticks warm wood gradient -->
+    <linearGradient id="wood-grad-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <!-- Muse wordmark gradient (bright for dark mode) -->
+    <linearGradient id="muse-text-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Playful Food × AI Muse Mascot Emblem -->
+  <g transform="translate(22, 10)">
+    <!-- Pair of playful chopsticks peeking out on the right -->
+    <g stroke="url(#wood-grad-d)" stroke-linecap="round">
+      <line x1="112" y1="88" x2="146" y2="28" stroke-width="5.5"/>
+      <line x1="120" y1="88" x2="156" y2="42" stroke-width="5.5"/>
+    </g>
+
+    <!-- Fresh emerald leaf peeking out on the left -->
+    <path d="M 52 90 C 26 86, 14 66, 20 42 C 44 44, 58 60, 60 82 C 60 86, 57 90, 52 90 Z"
+          fill="url(#leaf-grad-d)"/>
+    <path d="M 28 53 C 38 63, 46 73, 52 84"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Cute antenna with a twin green sprout on top of the Muse-bot -->
+    <line x1="80" y1="36" x2="80" y2="20" stroke="#818CF8" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Left sprout leaf -->
+    <path d="M 80 22 C 68 20, 63 11, 68 4 C 76 6, 81 13, 80 22 Z" fill="url(#leaf-grad-d)"/>
+    <!-- Right sprout leaf -->
+    <path d="M 80 22 C 92 20, 97 11, 92 4 C 84 6, 79 13, 80 22 Z" fill="#6EE7B7"/>
+
+    <!-- Cute headphone ear-cups on the Muse-bot -->
+    <rect x="34" y="54" width="12" height="24" rx="6" fill="#6366F1"/>
+    <rect x="114" y="54" width="12" height="24" rx="6" fill="#A78BFA"/>
+
+    <!-- Rounded AI Muse-bot head peeking happily out of the bowl -->
+    <rect x="42" y="34" width="76" height="62" rx="28" fill="url(#bot-head-d)"/>
+    <!-- Subtle glossy highlight on top of head -->
+    <path d="M 56 42 C 66 38, 94 38, 104 42" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Glossy dark face visor -->
+    <rect x="51" y="47" width="58" height="36" rx="16" fill="url(#visor-grad-d)"/>
+
+    <!-- Playful winking eyes + rosy digital cheeks + cheeky smile -->
+    <!-- Left eye: bright glowing cyan round eye with cute white shine -->
+    <circle cx="67" cy="63" r="6.2" fill="#38BDF8"/>
+    <circle cx="65" cy="60.8" r="2.1" fill="#FFFFFF"/>
+
+    <!-- Right eye: happy cheeky wink arc -->
+    <path d="M 87 64 C 90 58, 97 58, 100 64" fill="none" stroke="#38BDF8" stroke-width="3.8" stroke-linecap="round"/>
+
+    <!-- Cute digital blush cheeks -->
+    <ellipse cx="58.5" cy="70.5" rx="3.4" ry="2" fill="#FB7185" fill-opacity="0.8"/>
+    <ellipse cx="101.5" cy="70.5" rx="3.4" ry="2" fill="#FB7185" fill-opacity="0.8"/>
+
+    <!-- Happy little smile -->
+    <path d="M 73 72 C 77 77, 83 77, 87 72" fill="none" stroke="#BAE6FD" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Small cherry tomato & golden citrus accents resting on the rim -->
+    <circle cx="38" cy="84" r="8.5" fill="#F87171"/>
+    <circle cx="35.5" cy="81.5" r="2.2" fill="#FEE2E2" fill-opacity="0.85"/>
+    <circle cx="122" cy="84" r="8" fill="#FBBF24"/>
+    <circle cx="119.5" cy="81.5" r="2.2" fill="#FEF3C7" fill-opacity="0.85"/>
+
+    <!-- Sleek Nutrition Bowl (front foreground) -->
+    <path d="M 22 90 L 138 90 C 138 126, 112 148, 80 148 C 48 148, 22 126, 22 90 Z"
+          fill="url(#bowl-grad-d)"/>
+    <!-- Glossy curved highlight on the bowl -->
+    <path d="M 38 104 C 42 122, 56 134, 76 136"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Bowl rim -->
+    <rect x="18" y="86" width="124" height="8" rx="4" fill="url(#rim-grad-d)"/>
+    <!-- Tiny bot hands resting playfully over the front rim -->
+    <ellipse cx="53" cy="90" rx="8" ry="5.5" fill="#7DD3FC"/>
+    <ellipse cx="107" cy="90" rx="8" ry="5.5" fill="#A78BFA"/>
+    <!-- Minimalist bowl foot -->
+    <rect x="58" y="145" width="44" height="7" rx="3.5" fill="#C2410C"/>
+  </g>
+
+  <!-- Wordmark & Tagline (Dark Mode) -->
+  <g transform="translate(212, 0)">
+    <text x="0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-2.8">
+      <tspan fill="#F8FAFC">Crono</tspan><tspan fill="url(#muse-text-d)">Muse</tspan>
+    </text>
+    <text x="4" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.75" fill="#94A3B8">
+      CRONOMETER × META MUSE  ·  REMOTE MCP SERVER
+    </text>
+  </g>
+</svg>

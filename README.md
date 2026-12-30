@@ -1,14 +1,22 @@
-# CronoMuse
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="CronoMuse — Remote MCP Server for Cronometer and Meta Muse" src="assets/banner-light.svg" width="680">
+  </picture>
+</p>
 
-[![CI](https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml/badge.svg)](https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/CrisSherban/cronomuse?sort=semver)](https://github.com/CrisSherban/cronomuse/releases)
-[![Cronometer](https://img.shields.io/badge/Cronometer-Nutrition%20Tracker-FF6733)](https://cronometer.com/)
-[![Meta Muse](https://img.shields.io/badge/Meta%20Muse-Custom%20Connector-0668E1?logo=meta&logoColor=white)](https://muse.ai)
-[![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-7C3AED)](https://modelcontextprotocol.io/)
-[![Python 3.14+](https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Docker Multi-Arch](https://img.shields.io/badge/docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white)](Dockerfile)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
-[![License: MIT](https://img.shields.io/badge/license-MIT-16A34A.svg)](LICENSE)
+<p align="center">
+  <a href="https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml"><img src="https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/CrisSherban/cronomuse/releases"><img src="https://img.shields.io/github/v/release/CrisSherban/cronomuse?sort=semver" alt="Release"></a>
+  <a href="https://cronometer.com/"><img src="https://img.shields.io/badge/Cronometer-Nutrition%20Tracker-FF6733" alt="Cronometer"></a>
+  <a href="https://muse.ai"><img src="https://img.shields.io/badge/Meta%20Muse-Custom%20Connector-0668E1?logo=meta&logoColor=white" alt="Meta Muse"></a>
+  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-7C3AED" alt="MCP Streamable HTTP"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white" alt="Python 3.14+"></a>
+  <a href="Dockerfile"><img src="https://img.shields.io/badge/docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white" alt="Docker Multi-Arch"></a>
+  <a href="https://github.com/astral-sh/ruff"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json" alt="Ruff"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-16A34A.svg" alt="License: MIT"></a>
+</p>
 
 **CronoMuse** is a lightweight, self-hostable Remote MCP Server (Stateless Streamable HTTP) that connects your **[Cronometer](https://cronometer.com/)** nutrition diary to **[Meta Muse](https://muse.ai)** as a Custom Connector. It requires **no browser automation**, **no Cronometer Gold subscription**, and can run **100% for free with zero cold starts**.
 
