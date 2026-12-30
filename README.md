@@ -2,13 +2,15 @@
 
 [![CI](https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml/badge.svg)](https://github.com/CrisSherban/cronomuse/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/CrisSherban/cronomuse?sort=semver)](https://github.com/CrisSherban/cronomuse/releases)
-[![Python 3.14+](https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Cronometer](https://img.shields.io/badge/Cronometer-Nutrition%20Tracker-FF6733)](https://cronometer.com/)
+[![Meta Muse](https://img.shields.io/badge/Meta%20Muse-Custom%20Connector-0668E1?logo=meta&logoColor=white)](https://muse.ai)
 [![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-7C3AED)](https://modelcontextprotocol.io/)
+[![Python 3.14+](https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Docker Multi-Arch](https://img.shields.io/badge/docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white)](Dockerfile)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16A34A.svg)](LICENSE)
 
-**CronoMuse** is a lightweight, self-hostable Remote MCP Server (Stateless Streamable HTTP) that connects your Cronometer nutrition diary to **Meta Muse** as a Custom Connector. It requires **no browser automation**, **no Cronometer Gold subscription**, and can run **100% for free with zero cold starts**.
+**CronoMuse** is a lightweight, self-hostable Remote MCP Server (Stateless Streamable HTTP) that connects your **[Cronometer](https://cronometer.com/)** nutrition diary to **[Meta Muse](https://muse.ai)** as a Custom Connector. It requires **no browser automation**, **no Cronometer Gold subscription**, and can run **100% for free with zero cold starts**.
 
 ## Table of Contents
 
@@ -40,10 +42,10 @@
 
 Getting CronoMuse connected to Meta Muse takes **~5 minutes**, costs **$0**, and requires **no terminal or coding** when using Option A:
 
-- [ ] A **Cronometer** account (free tier works—Gold is not required).
+- [ ] A **[Cronometer](https://cronometer.com/)** account (free tier works—Gold is not required).
 - [ ] A free **[Render](https://render.com/)** account (no credit card required) — *or* Docker on an always-on computer for Option B.
 - [ ] A free **[UptimeRobot](https://uptimerobot.com/)** (or [cron-job.org](https://cron-job.org/)) account to keep Render awake 24/7.
-- [ ] **Meta Muse** with Custom Connectors enabled.
+- [ ] **[Meta Muse](https://muse.ai)** with Custom Connectors enabled.
 
 ---
 
