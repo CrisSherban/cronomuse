@@ -1,0 +1,47 @@
+[project]
+name = "cronomuse"
+version = "0.1.0"
+description = "Self-hostable Stateless Streamable HTTP Remote MCP server connecting Cronometer to Meta Muse"
+license = { text = "MIT" }
+keywords = ["cronometer", "mcp", "meta-muse", "nutrition", "streamable-http"]
+readme = "README.md"
+authors = [
+    { name = "CrisSherban", email = "sc.tudosie@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "cronometer-api-mcp>=0.3.1",
+    "httpx>=0.29.0",
+    "mcp>=2.4.1",
+    "python-dotenv>=1.2.5",
+    "starlette>=1.11.2",
+    "tzdata>=2026.6",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+cronomuse = "cronomuse:main"
+
+[build-system]
+requires = ["uv_build>=0.11.9,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

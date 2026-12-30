@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: cronomuse
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: CRONOMETER_USERNAME
+        sync: false
+      - key: CRONOMETER_PASSWORD
+        sync: false
+      - key: MCP_BEARER_TOKEN
+        generateValue: true
+      - key: CRONOMETER_ACCOUNT_TZ
+        value: ""
+      - key: CRONOMETER_TOTP_SECRET
+        value: ""
+      - key: CRONOMETER_MCP_PROFILE
+        value: "full"
+      - key: CRONOMETER_MCP_TOOLS
+        value: ""

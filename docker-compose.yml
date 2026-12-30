@@ -1,0 +1,32 @@
+services:
+  cronomuse:
+    image: ghcr.io/crissherban/cronomuse:latest
+    build: .
+    container_name: cronomuse
+    env_file:
+      - .env
+    # Bind strictly to localhost so you can front CronoMuse with HTTPS via
+    # Caddy, Nginx, Traefik, or Cloudflare Tunnel without exposing plain HTTP.
+    ports:
+      - "127.0.0.1:${PORT:-8000}:${PORT:-8000}"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cronomuse-tunnel
+    profiles:
+      - tunnel
+    depends_on:
+      cronomuse:
+        condition: service_healthy
+    environment:
+      - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN:?Set CLOUDFLARE_TUNNEL_TOKEN in .env to use the tunnel profile}
+    command: tunnel --no-autoupdate run
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
